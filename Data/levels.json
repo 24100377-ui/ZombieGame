@@ -1,0 +1,91 @@
+[
+  {
+    "id": "suburb-01",
+    "name": "Vườn Sau Nhà",
+    "subtitle": "Một zombie. Nhiều cách tiêu diệt.",
+    "order": 1,
+    "rows": 3,
+    "columns": 9,
+    "budget": 100,
+    "hint": "Khoai Tây Nổ chỉ tốn 25 nhưng cần 5 giây để kích hoạt. Hãy đặt nó đủ xa để zombie kịp bước vào vùng nổ.",
+    "zombies": [
+      { "kind": "Normal", "row": 1, "col": 8 }
+    ]
+  },
+  {
+    "id": "two-lanes",
+    "name": "Hai Lối Mòn",
+    "subtitle": "Mỗi hàng là một bài toán riêng.",
+    "order": 2,
+    "rows": 3,
+    "columns": 9,
+    "budget": 75,
+    "hint": "Một cây đậu Hà Lan tốn 100 và không vừa ngân sách. Hai Khoai Tây Nổ thì vừa.",
+    "zombies": [
+      { "kind": "Normal", "row": 0, "col": 8 },
+      { "kind": "Normal", "row": 2, "col": 8 }
+    ]
+  },
+  {
+    "id": "leap-frog",
+    "name": "Kẻ Nhảy Qua",
+    "subtitle": "Đừng để nó nhảy qua lá chắn cuối cùng.",
+    "order": 3,
+    "rows": 3,
+    "columns": 9,
+    "budget": 100,
+    "hint": "Zombie Nhảy bỏ qua cây đầu tiên gặp trên đường và miễn nhiễm sát thương cây khi đang bay. Quạt là khắc tinh của nó.",
+    "zombies": [
+      { "kind": "Normal", "row": 0, "col": 8 },
+      { "kind": "Jumper", "row": 1, "col": 8 }
+    ]
+  },
+  {
+    "id": "shovel-crew",
+    "name": "Cú Hất Xẻng",
+    "subtitle": "Đội hình có thể bị xáo trộn bất cứ lúc nào.",
+    "order": 4,
+    "rows": 3,
+    "columns": 9,
+    "budget": 150,
+    "hint": "Zombie Xẻng mất 1,25 giây để trồi lên. Cây tiêu hao không chặn đường nên nó không thể hất chúng.",
+    "zombies": [
+      { "kind": "Normal", "row": 0, "col": 8 },
+      { "kind": "Shoveler", "row": 1, "col": 8 },
+      { "kind": "Normal", "row": 2, "col": 8 }
+    ]
+  },
+  {
+    "id": "giant-step",
+    "name": "Bước Chân Khổng Lồ",
+    "subtitle": "Khổng Lồ cần tới bốn quả mìn, hoặc Cherry Bomb kèm một quả mìn. Đừng quên Imp.",
+    "order": 5,
+    "rows": 3,
+    "columns": 9,
+    "budget": 250,
+    "hint": "Khổng Lồ ném Imp ở cột 6,0 và 3,5. Hãy chặn đứng hắn trước khi hắn kịp ném Imp thứ hai, hoặc chuẩn bị đón Imp.",
+    "zombies": [
+      { "kind": "Normal", "row": 0, "col": 8 },
+      { "kind": "Giant", "row": 1, "col": 8 },
+      { "kind": "Jumper", "row": 2, "col": 8 }
+    ]
+  },
+  {
+    "id": "rush-hour",
+    "name": "Giờ Cao Điểm",
+    "subtitle": "Mọi tuyến đường đều đông. Tối ưu từng ô, từng đồng.",
+    "order": 6,
+    "rows": 3,
+    "columns": 9,
+    "budget": 300,
+    "hint": "Zombie Xẻng có thể hất cây chặn đường sang trái. Đừng để nó hất Hạt Óc Chó vào giữa đội hình đang cần chỗ.",
+    "zombies": [
+      { "kind": "Normal", "row": 0, "col": 8 },
+      { "kind": "Jumper", "row": 0, "col": 6 },
+      { "kind": "Shoveler", "row": 1, "col": 8 },
+      { "kind": "Normal", "row": 1, "col": 5 },
+      { "kind": "Giant", "row": 2, "col": 8 },
+      { "kind": "Normal", "row": 2, "col": 5 }
+    ]
+  }
+]

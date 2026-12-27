@@ -1,0 +1,94 @@
+[
+  {
+    "kind": "Normal",
+    "id": "normal",
+    "name": "Zombie Văn Phòng",
+    "role": "Cơ bản",
+    "description": "Nhân viên văn phòng lỡ hẹn với giờ tan ca. Chậm rãi, bền bỉ và luôn đói.",
+    "ability": "HP 100, tốc độ 0,42 ô/giây. Gặp cây chặn đường sẽ dừng lại, mỗi 0,8 giây gây 20 sát thương. Bị gió đẩy lùi.",
+    "maxHp": 100,
+    "moveSpeed": 0.42,
+    "attackDamage": 20,
+    "attackInterval": 0.8,
+    "windVulnerable": true,
+    "windKilled": false
+  },
+  {
+    "kind": "Jumper",
+    "id": "jumper",
+    "name": "Zombie Nhảy",
+    "role": "Vượt vật cản",
+    "description": "Vận động viên nghiệp dư, chỉ thích nhảy qua mọi thứ một lần duy nhất.",
+    "ability": "HP 120, tốc độ 0,48 ô/giây. Khi tới gần cây đầu tiên trên đường (bất kể loại cây), nhảy qua trong 0,75 giây và tiếp đất cách cây 0,65 ô về phía nhà. Mỗi trận chỉ nhảy 1 lần. Miễn nhiễm mọi sát thương cây khi đang nhảy, trừ Quạt: Quạt thổi bay ngay lập tức.",
+    "maxHp": 120,
+    "moveSpeed": 0.48,
+    "attackDamage": 20,
+    "attackInterval": 0.75,
+    "windVulnerable": true,
+    "windKilled": true,
+    "jump": {
+      "maxJumps": 1,
+      "duration": 0.75,
+      "triggerRange": 0.75,
+      "landingBack": 0.65
+    }
+  },
+  {
+    "kind": "Shoveler",
+    "id": "shoveler",
+    "name": "Zombie Xẻng",
+    "role": "Khống chế đội hình",
+    "description": "Công nhân công trình đội mũ bảo hộ, chuyên đào đất và hất cây chắn đường.",
+    "ability": "HP 180, tốc độ 0,36 ô/giây. Đầu trận trồi lên khỏi mặt đất trong 1,25 giây (miễn nhiễm sát thương khi còn ở dưới đất). Gặp cây chặn đường: dùng xẻng hất cây sang ô ngay phía sau (về phía nhà) nếu ô trống; cây bị hất mất 25 HP. Nếu ô đó đã có cây, cả hai cây không di chuyển và mỗi cây nhận 40 sát thương va chạm. Tối đa 2 lần hất, hồi 6 giây. Không thể hất cây ở cột đầu tiên — khi đó zombie tấn công như bình thường. Không bị gió ảnh hưởng.",
+    "maxHp": 180,
+    "moveSpeed": 0.36,
+    "attackDamage": 25,
+    "attackInterval": 0.85,
+    "windVulnerable": false,
+    "windKilled": false,
+    "shovel": {
+      "emergeTime": 1.25,
+      "maxUses": 2,
+      "cooldown": 6.0,
+      "windup": 0.45,
+      "recover": 0.65,
+      "flingDamage": 25,
+      "collisionDamage": 40
+    }
+  },
+  {
+    "kind": "Giant",
+    "id": "giant",
+    "name": "Zombie Khổng Lồ",
+    "role": "Áp lực chủ lực",
+    "description": "Gã khổng lồ chậm chạp với chiếc túi đầy zombie con. Càng gần nhà, hắn càng ném nhiều Imp.",
+    "ability": "HP 400, tốc độ 0,22 ô/giây, mỗi đòn 80 sát thương. Dừng lại 0,9 giây để ném Imp khi đi tới cột 6,0 rồi cột 3,5 (tối đa 2 Imp). Imp xuất hiện cách vị trí Khổng Lồ 2,6 ô về phía nhà. Nếu ô đáp có cây, Imp xuất hiện ngay bên phải cây đó. Khổng Lồ chết thì số Imp chưa ném không xuất hiện. Không bị gió ảnh hưởng.",
+    "maxHp": 400,
+    "moveSpeed": 0.22,
+    "attackDamage": 80,
+    "attackInterval": 1.6,
+    "windVulnerable": false,
+    "windKilled": false,
+    "giant": {
+      "throwTriggerXs": [6.0, 3.5],
+      "windup": 0.9,
+      "throwDistance": 2.6,
+      "throwCooldown": 0.8,
+      "minLandingX": 0.25
+    }
+  },
+  {
+    "kind": "Imp",
+    "id": "imp",
+    "name": "Zombie Con (Imp)",
+    "role": "Đột kích nhanh",
+    "description": "Zombie con bé nhỏ được Khổng Lồ ném thẳng qua hàng phòng thủ.",
+    "ability": "HP 50, tốc độ 0,9 ô/giây, mỗi đòn 15 sát thương. Được tính là zombie còn sống cho tới khi bị tiêu diệt. Bị gió đẩy lùi 3 ô. Chỉ xuất hiện khi Khổng Lồ ném; Khổng Lồ chết trước khi ném thì Imp không xuất hiện.",
+    "maxHp": 50,
+    "moveSpeed": 0.9,
+    "attackDamage": 15,
+    "attackInterval": 0.5,
+    "windVulnerable": true,
+    "windKilled": false
+  }
+]

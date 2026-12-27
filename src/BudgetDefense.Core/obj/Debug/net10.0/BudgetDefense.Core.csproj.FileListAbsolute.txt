@@ -1,0 +1,11 @@
+C:\learn\BudgetDefense\src\BudgetDefense.Core\obj\Debug\net10.0\BudgetDefense.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\learn\BudgetDefense\src\BudgetDefense.Core\obj\Debug\net10.0\BudgetDefense.Core.AssemblyInfoInputs.cache
+C:\learn\BudgetDefense\src\BudgetDefense.Core\obj\Debug\net10.0\BudgetDefense.Core.AssemblyInfo.cs
+C:\learn\BudgetDefense\src\BudgetDefense.Core\obj\Debug\net10.0\BudgetDefense.Core.csproj.CoreCompileInputs.cache
+C:\learn\BudgetDefense\src\BudgetDefense.Core\bin\Debug\net10.0\BudgetDefense.Core.deps.json
+C:\learn\BudgetDefense\src\BudgetDefense.Core\bin\Debug\net10.0\BudgetDefense.Core.dll
+C:\learn\BudgetDefense\src\BudgetDefense.Core\bin\Debug\net10.0\BudgetDefense.Core.pdb
+C:\learn\BudgetDefense\src\BudgetDefense.Core\obj\Debug\net10.0\BudgetDefense.Core.dll
+C:\learn\BudgetDefense\src\BudgetDefense.Core\obj\Debug\net10.0\refint\BudgetDefense.Core.dll
+C:\learn\BudgetDefense\src\BudgetDefense.Core\obj\Debug\net10.0\BudgetDefense.Core.pdb
+C:\learn\BudgetDefense\src\BudgetDefense.Core\obj\Debug\net10.0\ref\BudgetDefense.Core.dll

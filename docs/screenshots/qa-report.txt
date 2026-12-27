@@ -1,0 +1,180 @@
+Budget Defense QA run — 2026-12-28 01:41:54 — output: C:\learn\BudgetDefense\docs\screenshots
+PASS Mồi suburb-01: lời giải tham chiếu thắng trận
+PASS Mồi suburb-01: kết quả là Victory hợp lệ
+PASS Mồi suburb-01: BestCost = 25
+PASS Mồi suburb-01: thiết lập kỷ lục mới
+PASS Mồi two-lanes: lời giải tham chiếu thắng trận
+PASS Mồi two-lanes: kết quả là Victory hợp lệ
+PASS Mồi two-lanes: BestCost = 50
+PASS Mồi two-lanes: thiết lập kỷ lục mới
+PASS Mồi leap-frog: lời giải tham chiếu thắng trận
+PASS Mồi leap-frog: kết quả là Victory hợp lệ
+PASS Mồi leap-frog: BestCost = 75
+PASS Mồi leap-frog: thiết lập kỷ lục mới
+PASS Mồi shovel-crew: lời giải tham chiếu thắng trận
+PASS Mồi shovel-crew: kết quả là Victory hợp lệ
+PASS Mồi shovel-crew: BestCost = 100
+PASS Mồi shovel-crew: thiết lập kỷ lục mới
+PASS Bốn màn mồi đều có kỷ lục hợp lệ
+PASS Màn hình chính mở sau khi khởi động
+PASS Lưu ảnh 01-main-menu.png (1440×900)
+SHOT 01-main-menu.png 1440x900
+PASS Mở được lớp luật chơi
+PASS Lưu ảnh 02-rules.png (1440×900)
+SHOT 02-rules.png 1440x900
+PASS Đóng được lớp luật chơi
+PASS Mở được màn chọn cấp độ
+PASS Lưu ảnh 03-level-select.png (1440×900)
+SHOT 03-level-select.png 1440x900
+PASS Mở được phòng chuẩn bị cho giant-step
+PASS Đội hình mẫu trong phòng chuẩn bị có chi phí 100
+PASS Nút bắt đầu mở khi đội hình nằm trong ngân sách
+PASS Lưu ảnh 04-preparation.png (1440×900)
+SHOT 04-preparation.png 1440x900
+PASS Mở lại phòng chuẩn bị suburb-01
+PASS Đội hình vượt ngân sách có chi phí 250/100
+PASS Nút Bắt đầu bị khóa khi vượt ngân sách và chế độ thử nghiệm tắt
+PASS Chế độ thử nghiệm tắt theo mặc định
+PASS Lưu ảnh 05-preparation-over-budget.png (1440×900)
+SHOT 05-preparation-over-budget.png 1440x900
+PASS Không thể bắt đầu trận khi vượt ngân sách nếu chưa bật chế độ thử nghiệm
+PASS Vẫn ở phòng chuẩn bị sau khi bấm bắt đầu bất hợp lệ
+PASS Bật chế độ thử nghiệm mở khóa nút bắt đầu
+PASS Ô chế độ thử nghiệm được đánh dấu
+PASS Lưu ảnh 06-preparation-testmode.png (1440×900)
+SHOT 06-preparation-testmode.png 1440x900
+PASS Bắt đầu được trận vượt ngân sách ở chế độ thử nghiệm
+PASS Chi phí trận thử nghiệm là 250
+PASS Cờ cho phép vượt ngân sách được truyền vào mô phỏng
+PASS Tạm dừng và tua chính xác tới tick 112
+PASS Trận đấu đang tạm dừng
+PASS Lưu ảnh 07-battle-live.png (1440×900)
+SHOT 07-battle-live.png 1440x900
+PASS Màn kết quả vượt ngân sách hiển thị sau khi kết thúc
+PASS Thắng vượt ngân sách không hiện nút màn tiếp theo
+PASS Lưu ảnh 08-result-over-budget.png (1440×900)
+SHOT 08-result-over-budget.png 1440x900
+PASS Kết quả lượt chơi là OverBudget
+PASS Chi phí lượt chơi vượt ngân sách
+PASS Ngân sách màn suburb-01
+PASS Số vàng vượt ngân sách
+PASS BestCost sau trận vẫn là 25
+PASS BestCost trước trận là 25
+PASS Thắng vượt ngân sách không phải kỷ lục mới
+PASS Kỷ lục BestCost không đổi sau thắng vượt ngân sách
+PASS WinCount chỉ đếm thắng hợp lệ
+PASS CombatWinCount có đếm thắng vượt ngân sách
+PASS OverBudgetCount tăng lên 1
+PASS PlayCount tăng lên 2
+PASS DefeatCount vẫn là 0
+PASS Đội hình tốt nhất vẫn là đội hình cũ
+PASS Đội hình tốt nhất vẫn là Khoai Tây Nổ
+PASS Tệp lưu có bản ghi suburb-01
+PASS Đĩa lưu vẫn giữ BestCost 25
+PASS Đĩa lưu ghi nhận 1 lượt vượt ngân sách
+PASS Đĩa lưu ghi nhận 2 lượt chơi
+PASS Lịch sử trên đĩa có 2 lượt
+PASS Bản ghi xem lại thuộc trận vừa đấu
+PASS Bản ghi xem lại phân loại OverBudget
+PASS Thử lại mở lại phòng chuẩn bị
+PASS Thử lại giữ nguyên đội hình nháp (3 cây)
+PASS Đội hình nháp sau thử lại vẫn tốn 250
+PASS Mở phòng chuẩn bị giant-step với lời giải tham chiếu
+PASS Lời giải tham chiếu giant-step có chi phí 200/250
+PASS Nút bắt đầu mở cho lời giải hợp lệ
+PASS Vào trận trực tiếp giant-step
+PASS Mô phỏng trực tiếp ghi nhận chi phí 200
+PASS Trận hợp lệ không bật cờ vượt ngân sách
+PASS Tua trận giant-step tới tick 712
+PASS Trận giant-step chưa kết thúc ở tick 712
+PASS Lưu ảnh 09-battle-giant-step.png (1440×900)
+SHOT 09-battle-giant-step.png 1440x900
+PASS Màn kết quả chiến thắng hiển thị
+PASS Nút màn tiếp theo hiện sau thắng hợp lệ có màn kế
+PASS Lưu ảnh 10-result-victory.png (1440×900)
+SHOT 10-result-victory.png 1440x900
+PASS Kết quả lượt chơi là Victory
+PASS Chi phí trận thắng giant-step
+PASS Ngân sách giant-step
+PASS Tiết kiệm 50 vàng
+PASS BestCost giant-step được thiết lập 200
+PASS Trước trận giant-step chưa có kỷ lục
+PASS Trận thắng đầu tiên là kỷ lục mới
+PASS Bản ghi giant-step lưu BestCost 200
+PASS giant-step có 1 thắng hợp lệ
+PASS giant-step có 1 lượt chơi
+PASS Đội hình tốt nhất giant-step có 7 cây
+PASS Bản ghi xem lại thuộc giant-step
+PASS Bản ghi ghi nhận Victory
+PASS Bản ghi dài 1093 tick
+PASS Bản ghi có 49 sự kiện
+PASS Bản ghi phân loại Victory hợp lệ
+PASS Mở được màn xem lại từ màn kết quả
+PASS Trình xem lại biết tổng thời lượng 1093 tick
+PASS Thanh trượt thời gian tồn tại
+PASS Đã tạm dừng phát lại
+PASS Tua bản ghi tới tick 700
+PASS Con trượt thời gian khớp tick 700
+PASS Lưu ảnh 11-replay.png (1440×900)
+SHOT 11-replay.png 1440x900
+PASS Kéo con trượt chỉ xem trước, chưa thay đổi mô phỏng
+PASS Con trượt hiển thị mốc xem trước 300
+PASS Thả con trượt tua đúng tới tick 300
+PASS Tua tới rồi lùi về 300 rồi tiến lại 700 cho trạng thái giống hệt
+PASS Tua lùi về 300 tái tạo đúng trạng thái cũ
+PASS Tua về đầu bản ghi
+PASS Ở tick 0 chỉ có các sự kiện khởi tạo
+PASS Mọi sự kiện ở tick 0 đều có mốc tick bằng 0
+PASS Tua tới cuối bản ghi
+PASS Mô phỏng xem lại kết thúc ở cuối bản ghi
+PASS Mô phỏng xem lại kết thúc với Victory
+PASS Sự kiện dựng lại khớp 100% nhật ký gốc
+PASS Phát lại tự dừng khi ở cuối bản ghi
+PASS Bật phát lại tự động từ đầu
+PASS Phát lại tự nhiên tự dừng khi hết bản ghi
+PASS Phát lại tự nhiên đi hết 1093 tick
+PASS Phát lại tự nhiên tái tạo đúng toàn bộ sự kiện
+PASS Chữ ký trạng thái cuối trùng khớp sau khi phát tự nhiên
+PASS Bấm phát ở cuối bản ghi sẽ quay về đầu và phát lại
+PASS Từ màn xem lại quay về màn kết quả
+PASS Màn kết quả chiến thắng vẫn còn nút màn tiếp theo
+PASS Mở phòng chuẩn bị rush-hour
+PASS Màn rush-hour bắt đầu với đội hình trống
+PASS Vào trận rush-hour với đội hình trống
+PASS Màn kết quả thất bại hiển thị
+PASS Thất bại không hiện nút màn tiếp theo
+PASS Lưu ảnh 12-result-defeat.png (1440×900)
+SHOT 12-result-defeat.png 1440x900
+PASS Kết quả lượt chơi là Defeat
+PASS Đội hình trống có chi phí 0
+PASS Thất bại không tạo BestCost
+PASS Thất bại không phải kỷ lục mới
+PASS Bản ghi xem lại thuộc rush-hour
+PASS Bản ghi ghi nhận Defeat
+PASS Có bản ghi thống kê rush-hour
+PASS rush-hour vẫn chưa có kỷ lục sau thất bại
+PASS Không có đội hình tốt nhất sau thất bại
+PASS rush-hour có 1 lượt chơi
+PASS rush-hour có 0 thắng hợp lệ
+PASS rush-hour có 0 thắng chiến đấu
+PASS rush-hour có 1 thất bại
+PASS Lịch sử rush-hour có 1 lượt
+PASS Tệp lưu cuối cùng có đủ 6 màn
+PASS suburb-01 trên đĩa: BestCost 25
+PASS two-lanes trên đĩa: BestCost 50
+PASS leap-frog trên đĩa: BestCost 75
+PASS shovel-crew trên đĩa: BestCost 100
+PASS giant-step trên đĩa: BestCost 200
+PASS giant-step trên đĩa có 1 lượt trong lịch sử
+PASS rush-hour trên đĩa: chưa có kỷ lục
+PASS rush-hour trên đĩa: 1 thất bại
+PASS suburb-01 trên đĩa: 2 lượt trong lịch sử
+PASS Lượt mới nhất của suburb-01 là OverBudget
+PASS Lượt mới nhất của giant-step là Victory
+PASS Đọc lại được bản ghi xem lại cuối từ đĩa
+PASS Bản ghi trên đĩa thuộc trận vừa kết thúc (rush-hour)
+PASS Bản ghi trên đĩa ghi nhận Defeat
+PASS Sự kiện trong bản ghi trên đĩa khớp bản ghi trong bộ nhớ
+
+Checks: 164   Screenshots: 12   Failures: 0
+QA PASS

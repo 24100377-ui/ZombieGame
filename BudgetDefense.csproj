@@ -1,0 +1,21 @@
+<Project Sdk="Godot.NET.Sdk/4.8.0">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>BudgetDefense</RootNamespace>
+    <AssemblyName>BudgetDefense</AssemblyName>
+  </PropertyGroup>
+
+  <!-- The Godot project references the pure C# simulation project. Helper projects are built separately. -->
+  <ItemGroup>
+    <Compile Remove="src\**\*.cs" />
+    <Compile Remove="tests\**\*.cs" />
+    <Compile Remove="tools\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="src\BudgetDefense.Core\BudgetDefense.Core.csproj" />
+  </ItemGroup>
+</Project>
